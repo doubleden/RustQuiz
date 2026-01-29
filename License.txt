@@ -1,0 +1,30 @@
+License
+Last updated: January 29, 2026
+
+RustQuiz – End User License Agreement (EULA)
+
+1. Grant of License
+Subject to the terms of this License, you are granted a limited, non-exclusive, non-transferable license to use the RustQuiz application for personal, non-commercial use on devices that you own or control.
+
+2. Restrictions
+You may not:
+- Copy, modify, or create derivative works of the application
+- Reverse engineer, decompile, or disassemble the application (except as permitted by applicable law)
+- Redistribute, sublicense, rent, lease, or lend the application
+- Use the application for any commercial purpose without written permission
+
+3. Ownership
+All rights, title, and interest in and to the application remain with Denis Denisov. This License does not grant you any rights to trademarks, branding, or intellectual property of the application.
+
+4. No Warranty
+The application is provided "as is" without warranty of any kind. The author shall not be liable for any damages arising from the use or inability to use the application.
+
+5. Termination
+This License is effective until terminated. Your rights under this License will terminate automatically without notice if you fail to comply with any of its terms.
+
+6. Governing Law
+This License shall be governed by the laws applicable in the jurisdiction of the copyright holder, without regard to conflict of law principles.
+
+7. Contact
+For questions about this License or licensing terms:
+Email: denis.denisv8701@gmail.com
