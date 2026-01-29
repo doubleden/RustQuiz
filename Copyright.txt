@@ -1,0 +1,15 @@
+Copyright Notice
+Last updated: January 29, 2026
+
+Copyright (c) 2025–2026 Denis Denisov. All rights reserved.
+
+The RustQuiz application, including but not limited to its source code, design, graphics, user interface, and documentation, is the exclusive property of Denis Denisov.
+
+No part of this application may be reproduced, distributed, modified, or used in any form without prior written permission from the copyright holder, except as permitted by applicable law or the terms of the License accompanying this software.
+
+Trademarks
+RustQuiz and related names and logos are proprietary. The Rust programming language and related trademarks are the property of their respective owners and are not affiliated with this application.
+
+Contact
+For permissions or inquiries regarding copyright:
+Email: denis.denisv8701@gmail.com

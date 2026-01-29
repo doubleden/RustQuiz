@@ -81,6 +81,7 @@
 		05C16D782E97E75A00C35053 /* ButtonPressInStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C16D772E97E75A00C35053 /* ButtonPressInStyle.swift */; };
 		05C16D7A2E97EB8500C35053 /* Banner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C16D792E97EB8500C35053 /* Banner.swift */; };
 		05C16D7C2E97F10100C35053 /* MainProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05C16D7B2E97F10100C35053 /* MainProgressView.swift */; };
+		05CCBD032EF582530062B0AC /* AppDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CCBD022EF582530062B0AC /* AppDatabase.swift */; };
 		05E3CFC82EAFA4C900039E59 /* UncompletedQuizButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E3CFC72EAFA4C900039E59 /* UncompletedQuizButtonView.swift */; };
 		05E3CFCA2EAFAD7800039E59 /* DeletingIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E3CFC92EAFAD7800039E59 /* DeletingIndicatorView.swift */; };
 		05FA733C2E9FE29B003B9E10 /* SettingsTopBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FA733B2E9FE29B003B9E10 /* SettingsTopBarView.swift */; };
@@ -163,6 +164,7 @@
 		05C16D772E97E75A00C35053 /* ButtonPressInStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonPressInStyle.swift; sourceTree = "<group>"; };
 		05C16D792E97EB8500C35053 /* Banner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Banner.swift; sourceTree = "<group>"; };
 		05C16D7B2E97F10100C35053 /* MainProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainProgressView.swift; sourceTree = "<group>"; };
+		05CCBD022EF582530062B0AC /* AppDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDatabase.swift; sourceTree = "<group>"; };
 		05E3CFC72EAFA4C900039E59 /* UncompletedQuizButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UncompletedQuizButtonView.swift; sourceTree = "<group>"; };
 		05E3CFC92EAFAD7800039E59 /* DeletingIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeletingIndicatorView.swift; sourceTree = "<group>"; };
 		05FA733B2E9FE29B003B9E10 /* SettingsTopBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsTopBarView.swift; sourceTree = "<group>"; };
@@ -506,6 +508,7 @@
 			isa = PBXGroup;
 			children = (
 				056C6C112E868A07006C44D3 /* RustQuizApp.swift */,
+				05CCBD022EF582530062B0AC /* AppDatabase.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -675,6 +678,7 @@
 				05767D742EA9486700C29477 /* PrivacyPoliceView.swift in Sources */,
 				054AB5FA2EA23E67005EDAC7 /* MainButtonShape.swift in Sources */,
 				05402BB72E9FE89C00AA10EE /* SettingsSectionView.swift in Sources */,
+				05CCBD032EF582530062B0AC /* AppDatabase.swift in Sources */,
 				056C6CED2E86B6BB006C44D3 /* OnBoardingScreenView.swift in Sources */,
 				054AB5FC2EA25C61005EDAC7 /* QuizAnswerButtonView.swift in Sources */,
 				05C16D7A2E97EB8500C35053 /* Banner.swift in Sources */,
